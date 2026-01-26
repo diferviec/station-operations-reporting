@@ -8,7 +8,7 @@ Analyze travel demand, peak hours, and station-to-station flows
 to support operational decision-making.
 
 ## Dashboard (Public)
-
+🔗 Power BI Dashboard
 [![Power BI Dashboard](images/dashboard_preview.png)](https://app.powerbi.com/view?r=eyJrIjoiYzZkZTA4MmQtNjllYS00MDUxLWI2NmQtNGRjNzRiOTJjMjNkIiwidCI6IjU4NWE0ZDkyLWRiMWQtNGJiYi1iNWFjLWM1Mjk5ZTM4OTRlMyIsImMiOjR9)
 
 ## Key Insights
